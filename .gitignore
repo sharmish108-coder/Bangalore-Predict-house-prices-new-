@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.vscode/
+.DS_Store
+Bengaluru_House_Data.csv
+Bangalore House Price Prediction.ipynb
